@@ -5,8 +5,8 @@
 ########################
 FROM alpine:3.20 AS build
 
-ARG NGINX_VERSION=1.31.9
-ARG NAXSI_VERSION=1.7
+ARG NGINX_VERSION=1.31.11
+ARG NAXSI_VERSION=1.8
 
 # Build deps
 RUN apk add --no-cache \
