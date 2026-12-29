@@ -27,7 +27,7 @@ if [ -z "$ARCHIVE_URL" ]; then
 fi
 
 curl -fsSL "$ARCHIVE_URL" -o "$TMP_DIR/naxsi.tar.gz"
-tar -xzf "$TMP_DIR/naxsi.tar.gz" -C "$TMP_DIR" --strip-components=1 "*/naxsi_rules"
+tar -xzf "$TMP_DIR/naxsi.tar.gz" -C "$TMP_DIR" --strip-components=1 --wildcards "*/naxsi_rules"
 
 SRC_RULES_DIR="$TMP_DIR/naxsi_rules"
 if [ ! -d "$SRC_RULES_DIR" ]; then
